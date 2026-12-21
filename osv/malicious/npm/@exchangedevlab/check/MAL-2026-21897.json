@@ -52,6 +52,14 @@
     },
     {
       "type": "REPORT",
+      "url": "https://protet.io/disclosures/npm-assessment-kit-stealer-vitest-core"
+    },
+    {
+      "type": "REPORT",
+      "url": "https://protet.io/disclosures/exchangedevlab-check-1.2.8"
+    },
+    {
+      "type": "REPORT",
       "url": "https://protet.io/intel/npm/@exchangedevlab/check/1.2.8"
     }
   ],

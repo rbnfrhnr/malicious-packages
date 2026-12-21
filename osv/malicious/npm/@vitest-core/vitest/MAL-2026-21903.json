@@ -84,6 +84,10 @@
     {
       "type": "ADVISORY",
       "url": "https://github.com/advisories/GHSA-vj4r-jvv5-2g25"
+    },
+    {
+      "type": "REPORT",
+      "url": "https://protet.io/disclosures/npm-assessment-kit-stealer-vitest-core"
     }
   ],
   "database_specific": {
